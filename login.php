@@ -23,25 +23,40 @@ if(isset($_POST['login'])) {
             exit();
 
         } else {
-            echo "Wrong Password";
+            echo "<div class='success'>Wrong Password</div>";
         }
-
-    } else {
-        echo "User Not Found";
     }
 }
 ?>
 
+<link rel="stylesheet" href="style.css">
+
+<div class="main">
+
+<div class="card">
+
+<h1>🔐 Login</h1>
+
+<br>
+
 <form method="POST">
 
-    <h2>Login</h2>
+<input type="text"
+name="username"
+placeholder="Enter Username"
+required>
 
-    <input type="text" name="username" placeholder="Username" required>
-    <br><br>
+<input type="password"
+name="password"
+placeholder="Enter Password"
+required>
 
-    <input type="password" name="password" placeholder="Password" required>
-    <br><br>
-
-    <button type="submit" name="login">Login</button>
+<button type="submit" name="login">
+Login
+</button>
 
 </form>
+
+</div>
+
+</div>

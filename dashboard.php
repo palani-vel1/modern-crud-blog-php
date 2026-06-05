@@ -7,14 +7,45 @@ if(!isset($_SESSION['username'])) {
 }
 ?>
 
-<h2>Welcome <?php echo $_SESSION['username']; ?></h2>
+<link rel="stylesheet" href="style.css">
 
-<a href="add_post.php">Add Post</a>
+<div class="sidebar">
 
-<br><br>
+<div class="logo">
+    Blogify
+</div>
 
-<a href="index.php">View Posts</a>
+<a href="dashboard.php">🏠 Dashboard</a>
 
-<br><br>
+<a href="add_post.php">➕ Add Post</a>
 
-<a href="logout.php">Logout</a>
+<a href="index.php">📚 All Posts</a>
+
+<a href="logout.php">🚪 Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+
+<h1>Welcome, <?php echo $_SESSION['username']; ?> 👋</h1>
+
+<p>Manage your blog posts easily.</p>
+
+</div>
+
+<div class="card">
+
+<h2>Dashboard Overview</h2>
+
+<br>
+
+<p>
+This modern CRUD dashboard allows you to create,
+read, update and delete blog posts with a stylish UI.
+</p>
+
+</div>
+
+</div>
